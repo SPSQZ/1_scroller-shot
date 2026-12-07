@@ -1,0 +1,25 @@
+<Window x:Class="ScreenPano.CaptureToolbarWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="ScreenPano capture controls" Height="96" Width="380"
+        MinHeight="88" MinWidth="340" ResizeMode="CanResizeWithGrip" WindowStyle="ToolWindow"
+        ShowInTaskbar="True" Topmost="True" ShowActivated="False"
+        WindowStartupLocation="Manual" Background="#172033">
+    <DockPanel Margin="10" LastChildFill="True">
+        <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" VerticalAlignment="Center">
+            <Button x:Name="StaticModeButton" Content="Keep UI" MinWidth="82" Padding="8,5"
+                    FontSize="11" ToolTip="Toggle between keeping static UI edges or cropping to moving content only"
+                    Click="StaticModeButton_Click" />
+            <Button Content="Finish" MinWidth="64" Margin="6,0,0,0" Padding="9,5"
+                    FontSize="12" Click="FinishButton_Click" />
+            <Button Content="Cancel" MinWidth="64" Margin="6,0,0,0" Padding="9,5"
+                    FontSize="12" Click="CancelButton_Click" />
+        </StackPanel>
+        <StackPanel VerticalAlignment="Center" Margin="0,0,8,0">
+            <TextBlock Text="Capturing" Foreground="White" FontWeight="SemiBold" />
+            <TextBlock x:Name="StatusText" Text="Scroll or pan the target"
+                       Margin="0,3,0,0" Foreground="#CDD5E5" FontSize="11"
+                       TextTrimming="CharacterEllipsis" />
+        </StackPanel>
+    </DockPanel>
+</Window>

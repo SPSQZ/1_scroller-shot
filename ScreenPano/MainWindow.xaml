@@ -1,0 +1,60 @@
+<Window x:Class="ScreenPano.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="ScreenPano" Icon="Assets/ScreenPano.ico" Height="720" Width="1080"
+        MinHeight="480" MinWidth="760"
+        Background="#F4F6FA"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="28">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="*" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <StackPanel>
+            <TextBlock Text="ScreenPano" FontSize="30" FontWeight="SemiBold" Foreground="#172033" />
+            <TextBlock Margin="0,5,0,0" Text="Capture a screen region and build a panorama from what you see."
+                       FontSize="14" Foreground="#5E687B" />
+        </StackPanel>
+
+        <DockPanel Grid.Row="1" Margin="0,22,0,16" LastChildFill="False">
+            <Button x:Name="SelectAreaButton" Content="Start panorama"
+                    Padding="18,10" FontSize="14" FontWeight="SemiBold"
+                    Background="#315EFB" Foreground="White" BorderThickness="0"
+                    Click="SelectAreaButton_Click" />
+            <Button x:Name="SaveButton" Content="Save PNG" Margin="10,0,0,0"
+                    Padding="18,10" FontSize="14" IsEnabled="False"
+                    Click="SaveButton_Click" />
+            <TextBlock Text="Static UI:" Margin="16,0,6,0" VerticalAlignment="Center"
+                       Foreground="#5E687B" />
+            <ComboBox x:Name="StaticModeComboBox" Width="190" VerticalAlignment="Center"
+                      Padding="8,7" SelectionChanged="StaticModeComboBox_SelectionChanged"
+                      ToolTip="Choose whether static bars/sidebars stay pinned once or get cropped to the moving content only">
+                <ComboBoxItem Content="Keep static UI (pin edges)" Tag="KeepStaticFrame" />
+                <ComboBoxItem Content="Moving area only (crop)" Tag="MovingContentOnly" />
+            </ComboBox>
+            <TextBlock x:Name="ImageSizeText" Margin="16,0,0,0" VerticalAlignment="Center"
+                       Foreground="#5E687B" />
+            <Button Content="Settings" Padding="14,8" DockPanel.Dock="Right"
+                    Click="SettingsButton_Click" />
+        </DockPanel>
+
+        <Border Grid.Row="2" Background="#E7EAF0" CornerRadius="8" Padding="12">
+            <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Auto">
+                <Grid>
+                    <TextBlock x:Name="PreviewPlaceholder"
+                               Text="Your selected screen area will appear here."
+                               HorizontalAlignment="Center" VerticalAlignment="Center"
+                               Foreground="#697386" FontSize="15" />
+                    <Image x:Name="PreviewImage" Stretch="Uniform" />
+                </Grid>
+            </ScrollViewer>
+        </Border>
+
+        <TextBlock x:Name="StatusText" Grid.Row="3" Margin="0,14,0,0"
+                   Text="Ready. Press Alt + Print Screen to start a panorama."
+                   Foreground="#5E687B" />
+    </Grid>
+</Window>
