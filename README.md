@@ -1,5 +1,11 @@
 # ScreenPano
 
+![Done](https://img.shields.io/badge/Done-100%25-brightgreen)
+![Future Upgrade](https://img.shields.io/badge/Future%20Upgrade-Planned%20%28Standalone%29-blue)
+![Project Scope](https://img.shields.io/badge/Scope-Standalone-blueviolet)
+![Release](https://img.shields.io/badge/Release-v1.0.0-orange)
+![Platform](https://img.shields.io/badge/Platform-Windows%2011%20x64-0078d4)
+
 **A Panorama Camera for Your Windows 11 Screen.**
 
 Instead of taking a stack of overlapping screenshots and stitching them yourself, point a fixed capture window at any part of your screen, scroll or pan naturally underneath it—vertically, horizontally, or diagonally—and **ScreenPano** watches the pixels move to continuously weave everything into **one seamless, full-resolution PNG**.
