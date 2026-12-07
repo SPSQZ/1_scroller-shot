@@ -148,7 +148,7 @@ Real-world testing on complex app windows (e.g., Discord's channel list with a f
 
 ## Immediate next step
 
-Standalone single-file Windows x64 executable produced at `artifacts\ScreenPano-win-x64-v4\ScreenPano.exe` (and zipped at `artifacts\ScreenPano-win-x64-v4.zip`). Ready to push source to GitHub and attach the `.exe` or `.zip` as a GitHub Release asset.
+Standalone single-file Windows x64 executable produced at `artifacts\ScreenPano-win-x64-v1\ScreenPano.exe` (and zipped at `artifacts\ScreenPano-win-x64-v1.zip`) for public **v1.0.0** release. Ready to push source to GitHub and attach the `.exe` or `.zip` as a GitHub Release asset.
 
 ## Future ideas
 
